@@ -1,0 +1,4 @@
+1|The Machinist|Psixoloji Triller|101|18
+2|The Game|Triller|129|16
+3|Gone Girl|Detektiv|149|18
+4|The Prestige|Dram|130|12

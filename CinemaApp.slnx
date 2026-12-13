@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/sample-data/" />
+  <Project Path="CinemaApp.BLL/CinemaApp.BLL.csproj" />
+  <Project Path="CinemaApp.ConsoleUI/CinemaApp.ConsoleUI.csproj" />
+  <Project Path="CinemaApp.DAL/CinemaApp.DAL.csproj" />
+</Solution>
